@@ -4,7 +4,7 @@
  "final_seen_utc": "2026-11-29T03:31:16+00:00",
  "away": {"abbr": "IND", "name": "Pacers", "score": 107},
  "home": {"abbr": "CHI", "name": "Bulls", "score": 108},
- "pending": [{"delta": 1, "detected_utc": "2026-11-29T15:41:12+00:00", "minutes_after_final": 729, "new": 1, "note": "moved from Jalen Slawson", "old": 0, "play_options": ["Q1 1:31, Noa Essengue bad pass turnover (Jalen Slawson steals)", "Q4 11:00, Tre Jones lost ball turnover (Jalen Slawson steals)"], "player_id": "2580365", "player_name": "Larry Nance Jr.", "stat": "steals", "team": "IND"}, {"delta": -1, "detected_utc": "2026-11-29T15:41:12+00:00", "minutes_after_final": 729, "new": 1, "note": "moved to Larry Nance Jr.", "old": 2, "play_options": ["Q1 1:31, Noa Essengue bad pass turnover (Jalen Slawson steals)", "Q4 11:00, Tre Jones lost ball turnover (Jalen Slawson steals)"], "player_id": "4398207", "player_name": "Jalen Slawson", "stat": "steals", "team": "IND"}],
+ "pending": [],
  "players": {
   "2990984": {"name": "Buddy Hield", "stats": {"assists": 8, "blocks": 1, "defensiveRebounds": 4, "fieldGoalsAttempted": 15, "fieldGoalsMade": 7, "fouls": 3, "freeThrowsAttempted": 0, "freeThrowsMade": 0, "offensiveRebounds": 2, "points": 19, "rebounds": 6, "steals": 1, "threePointFieldGoalsAttempted": 11, "threePointFieldGoalsMade": 5, "turnovers": 1}, "team": "CHI"},
   "4848625": {"name": "Dailyn Swain", "stats": {"assists": 1, "blocks": 0, "defensiveRebounds": 1, "fieldGoalsAttempted": 5, "fieldGoalsMade": 3, "fouls": 2, "freeThrowsAttempted": 0, "freeThrowsMade": 0, "offensiveRebounds": 0, "points": 7, "rebounds": 1, "steals": 0, "threePointFieldGoalsAttempted": 1, "threePointFieldGoalsMade": 1, "turnovers": 1}, "team": "CHI"},

@@ -1,15 +1,15 @@
 {
  "limit_alert": "x-limit-2026-11-25",
- "notify_count": 1,
+ "notify_count": 3,
  "notify_date": "2026-11-29",
  "outbox": [],
  "slow_check": "2026-11-29T15",
  "sweep_date": "2026-11-29",
  "x_reads": {
   "day": "2026-11-29",
-  "day_count": 10,
+  "day_count": 20,
   "month": "2026-11",
-  "month_count": 343,
-  "total": 343
+  "month_count": 353,
+  "total": 353
  }
 }
