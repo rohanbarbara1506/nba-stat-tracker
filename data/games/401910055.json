@@ -4,7 +4,7 @@
  "final_seen_utc": "2026-11-30T01:42:10+00:00",
  "away": {"abbr": "ORL", "name": "Magic", "score": 108},
  "home": {"abbr": "DET", "name": "Pistons", "score": 101},
- "pending": [{"delta": -1, "detected_utc": "2026-11-30T03:23:13+00:00", "minutes_after_final": 101, "new": 6, "note": "", "old": 7, "player_id": "4566434", "player_name": "Franz Wagner", "stat": "rebounds", "team": "ORL"}, {"delta": -1, "detected_utc": "2026-11-30T03:23:13+00:00", "minutes_after_final": 101, "new": 2, "note": "", "old": 3, "player_id": "4566434", "player_name": "Franz Wagner", "stat": "offensiveRebounds", "team": "ORL"}],
+ "pending": [],
  "players": {
   "4684742": {"name": "Ausar Thompson", "stats": {"assists": 7, "blocks": 2, "defensiveRebounds": 4, "fieldGoalsAttempted": 10, "fieldGoalsMade": 5, "fouls": 0, "freeThrowsAttempted": 2, "freeThrowsMade": 1, "offensiveRebounds": 3, "points": 11, "rebounds": 7, "steals": 2, "threePointFieldGoalsAttempted": 0, "threePointFieldGoalsMade": 0, "turnovers": 3}, "team": "DET"},
   "4700852": {"name": "Chaz Lanier", "stats": {}, "team": "DET"},
