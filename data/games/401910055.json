@@ -4,7 +4,7 @@
  "final_seen_utc": "2026-11-30T01:42:10+00:00",
  "away": {"abbr": "ORL", "name": "Magic", "score": 108},
  "home": {"abbr": "DET", "name": "Pistons", "score": 101},
- "pending": [],
+ "pending": [{"delta": -1, "detected_utc": "2026-11-30T03:23:13+00:00", "minutes_after_final": 101, "new": 6, "note": "", "old": 7, "player_id": "4566434", "player_name": "Franz Wagner", "stat": "rebounds", "team": "ORL"}, {"delta": -1, "detected_utc": "2026-11-30T03:23:13+00:00", "minutes_after_final": 101, "new": 2, "note": "", "old": 3, "player_id": "4566434", "player_name": "Franz Wagner", "stat": "offensiveRebounds", "team": "ORL"}],
  "players": {
   "4684742": {"name": "Ausar Thompson", "stats": {"assists": 7, "blocks": 2, "defensiveRebounds": 4, "fieldGoalsAttempted": 10, "fieldGoalsMade": 5, "fouls": 0, "freeThrowsAttempted": 2, "freeThrowsMade": 1, "offensiveRebounds": 3, "points": 11, "rebounds": 7, "steals": 2, "threePointFieldGoalsAttempted": 0, "threePointFieldGoalsMade": 0, "turnovers": 3}, "team": "DET"},
   "4700852": {"name": "Chaz Lanier", "stats": {}, "team": "DET"},
@@ -21,7 +21,7 @@
   "4593034": {"name": "Alex Morales", "stats": {}, "team": "ORL"},
   "4712849": {"name": "Anthony Black", "stats": {"assists": 5, "blocks": 0, "defensiveRebounds": 1, "fieldGoalsAttempted": 4, "fieldGoalsMade": 3, "fouls": 1, "freeThrowsAttempted": 2, "freeThrowsMade": 1, "offensiveRebounds": 1, "points": 7, "rebounds": 2, "steals": 0, "threePointFieldGoalsAttempted": 0, "threePointFieldGoalsMade": 0, "turnovers": 2}, "team": "ORL"},
   "4066320": {"name": "Desmond Bane", "stats": {"assists": 2, "blocks": 0, "defensiveRebounds": 4, "fieldGoalsAttempted": 21, "fieldGoalsMade": 10, "fouls": 2, "freeThrowsAttempted": 3, "freeThrowsMade": 3, "offensiveRebounds": 2, "points": 27, "rebounds": 6, "steals": 0, "threePointFieldGoalsAttempted": 9, "threePointFieldGoalsMade": 4, "turnovers": 3}, "team": "ORL"},
-  "4566434": {"name": "Franz Wagner", "stats": {"assists": 7, "blocks": 0, "defensiveRebounds": 4, "fieldGoalsAttempted": 20, "fieldGoalsMade": 9, "fouls": 0, "freeThrowsAttempted": 14, "freeThrowsMade": 12, "offensiveRebounds": 3, "points": 31, "rebounds": 7, "steals": 2, "threePointFieldGoalsAttempted": 2, "threePointFieldGoalsMade": 1, "turnovers": 4}, "team": "ORL"},
+  "4566434": {"name": "Franz Wagner", "stats": {"assists": 7, "blocks": 0, "defensiveRebounds": 4, "fieldGoalsAttempted": 20, "fieldGoalsMade": 9, "fouls": 0, "freeThrowsAttempted": 14, "freeThrowsMade": 12, "offensiveRebounds": 2, "points": 31, "rebounds": 6, "steals": 2, "threePointFieldGoalsAttempted": 2, "threePointFieldGoalsMade": 1, "turnovers": 4}, "team": "ORL"},
   "4348700": {"name": "Goga Bitadze", "stats": {"assists": 2, "blocks": 2, "defensiveRebounds": 6, "fieldGoalsAttempted": 3, "fieldGoalsMade": 2, "fouls": 5, "freeThrowsAttempted": 0, "freeThrowsMade": 0, "offensiveRebounds": 3, "points": 4, "rebounds": 9, "steals": 0, "threePointFieldGoalsAttempted": 0, "threePointFieldGoalsMade": 0, "turnovers": 0}, "team": "ORL"},
   "4432165": {"name": "Jalen Suggs", "stats": {"assists": 6, "blocks": 0, "defensiveRebounds": 5, "fieldGoalsAttempted": 10, "fieldGoalsMade": 4, "fouls": 1, "freeThrowsAttempted": 0, "freeThrowsMade": 0, "offensiveRebounds": 3, "points": 11, "rebounds": 8, "steals": 4, "threePointFieldGoalsAttempted": 8, "threePointFieldGoalsMade": 3, "turnovers": 7}, "team": "ORL"},
   "4278572": {"name": "Jamal Cain", "stats": {}, "team": "ORL"},
