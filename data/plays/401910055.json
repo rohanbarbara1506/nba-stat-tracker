@@ -136,7 +136,7 @@
 {"credits": [["4395702", "defensiveRebounds", 1], ["4395702", "rebounds", 1]], "text": "Isaiah Joe defensive rebound", "when": "Q3 6:21"},
 {"credits": [["4432165", "steals", 1], ["5107199", "turnovers", 1]], "text": "Daniss Jenkins bad pass turnover (Jalen Suggs steals)", "when": "Q3 6:10"},
 {"credits": [["4702382", "offensiveRebounds", 1], ["4702382", "rebounds", 1]], "text": "Tristan da Silva offensive rebound", "when": "Q3 6:06"},
-{"credits": [["4066320", "fieldGoalsMade", 1], ["4066320", "points", 3], ["4066320", "threePointFieldGoalsMade", 1]], "text": "Desmond Bane makes 25-foot three point jumper", "when": "Q3 5:58"},
+{"credits": [["4066320", "fieldGoalsMade", 1], ["4066320", "points", 3], ["4066320", "threePointFieldGoalsMade", 1], ["4702382", "assists", 1]], "text": "Desmond Bane makes 25-foot three point jumper (Tristan da Silva assists)", "when": "Q3 5:58"},
 {"credits": [["4432165", "steals", 1], ["5107199", "turnovers", 1]], "text": "Daniss Jenkins lost ball turnover (Jalen Suggs steals)", "when": "Q3 5:48"},
 {"credits": [["4277847", "freeThrowsMade", 1], ["4277847", "points", 1]], "text": "Wendell Carter Jr. makes free throw 2 of 2", "when": "Q3 5:46"},
 {"credits": [["4277847", "defensiveRebounds", 1], ["4277847", "rebounds", 1]], "text": "Wendell Carter Jr. defensive rebound", "when": "Q3 5:28"},
