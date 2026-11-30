@@ -276,6 +276,29 @@ class TrackerTests(unittest.TestCase):
         self.tracker.run_once()
         self.assertEqual(os.listdir(self.tracker.plays_dir), [])
 
+    def test_daily_report_lists_the_last_day_with_post_links(self):
+        self.with_plays(GORDON_ASSIST)
+        self.tracker.run_once()
+        self.with_plays(GORDON_ASSIST, gordon_ast=0, jokic_fga=15)
+        self.clock += timedelta(minutes=15)
+        self.tracker.run_once()
+        self.clock += timedelta(minutes=15)
+        self.tracker.run_once()                                  # both changes confirmed
+        report = logger.daily_report(self.tracker)
+        self.assertIn("1 to post across 1 games. 1 minor changes. 0 flipped back.", report)
+        self.assertIn("## DEN 112 @ LAL 118, 11/14", report)
+        self.assertIn("- 🔴 **Aaron Gordon (DEN): -1 AST** (now 0, was 1), seen 15 min after the game. "
+                      "Play: Q2 7:41, Nikola Jokic makes 2-foot dunk (Aaron Gordon assists).", report)
+        tweet = urllib.parse.unquote(report.split("[Post to X](https://x.com/intent/post?text=")[1].split(")")[0])
+        self.assertTrue(tweet.startswith("🔴 NBA Stat Correction | 11/14\n\nAaron Gordon (DEN): -1 AST"))
+        self.assertIn("- Minor, no post: Nikola Jokic FGA 14 -> 15", report)
+        self.clock += timedelta(hours=25)                        # a day later there is nothing new
+        self.assertIn("No stat corrections in the last 24 hours.", logger.daily_report(self.tracker))
+
+    def test_daily_report_says_how_long_after_the_game(self):
+        self.assertEqual(logger.waited(14), "14 min")
+        self.assertEqual(logger.waited(928), "15 hours")
+
     def test_flipped_back_stat_is_cancelled_not_sent(self):
         self.tracker.run_once()
         self.run_after(jokic_ast=9)

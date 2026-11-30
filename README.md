@@ -83,6 +83,8 @@ repository's history is a record of every box score change.
 
 - **See what it has found:** open the repository's Issues tab, or look at
   `logs/corrections.log`.
+- **See the last day in one place:** `python3 logger.py daily` prints every correction from the
+  last 24 hours, grouped by game, each with its Post to X link.
 - **Run it right now:** Actions tab > "Track stat corrections" > "Run workflow".
 - **Send a test notification:** same button, with "Send one sample notification" ticked.
 - **Pause it:** Actions tab > "Track stat corrections" > "..." menu > "Disable workflow".

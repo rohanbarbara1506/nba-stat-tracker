@@ -12,6 +12,7 @@ Data comes from ESPN's public NBA feed (NBA.com's own feeds block scripts).
 Usage:
     python3 logger.py once          # one pass (GitHub runs this on a schedule)
     python3 logger.py report        # summarize what has been logged so far
+    python3 logger.py daily         # the last 24 hours of corrections, with Post to X links
     python3 logger.py test-notify   # send one sample notification (on GitHub)
 """
 
@@ -582,7 +583,10 @@ class XSearch:
 # ---------------------------------------------------------------------------
 
 class GitHubNotifier:
-    """Opens a GitHub issue per batch of corrections. GitHub then emails/pushes the owner."""
+    """Opens a GitHub issue per batch of corrections, holding the Post to X links and reply drafts.
+
+    The issues no longer mention the owner: the daily report is how corrections are read now.
+    """
 
     def __init__(self, repo, token, owner=None):
         self.repo, self.token, self.owner = repo, token, owner
@@ -592,7 +596,7 @@ class GitHubNotifier:
         repo, token = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
         if not (repo and token):
             return None
-        return cls(repo, token, os.environ.get("GITHUB_REPOSITORY_OWNER"))
+        return cls(repo, token)
 
     def _request(self, method, path, payload=None):
         req = urllib.request.Request(
@@ -1085,6 +1089,73 @@ class Tracker:
                 r["stat"], r["old"], r["new"], r["note"]))
 
 
+def waited(minutes):
+    """How long after the final buzzer a change was first seen, in words."""
+    if minutes < 120:
+        return "%d min" % minutes
+    return "%d hours" % round(minutes / 60.0)
+
+
+def daily_report(tracker, hours=24):
+    """Markdown summary of the corrections settled in the last `hours`, grouped by game."""
+    now = tracker.now()
+    since = now - timedelta(hours=hours)
+    records = []
+    if os.path.exists(tracker.corrections_path):
+        with open(tracker.corrections_path, encoding="utf-8") as fh:
+            records = [json.loads(line) for line in fh if line.strip()]
+    records = [r for r in records if since < as_time(r["resolved_utc"]) <= now]
+    games = tracker.load_games()
+    stat_keys = {label: key for key, label in LABELS.items()}
+    posts = [r for r in records if r["status"] == "confirmed" and r["headline"]]
+    minor = [r for r in records if r["status"] == "confirmed" and not r["headline"]]
+    flipped = [r for r in records if r["status"] != "confirmed"]
+
+    lines = ["# NBA stat corrections, last %d hours" % hours, ""]
+    if not records:
+        lines.append("No stat corrections in the last %d hours." % hours)
+    else:
+        lines.append("%d to post across %d games. %d minor changes. %d flipped back." % (
+            len(posts), len({r["game_id"] for r in posts}), len(minor), len(flipped)))
+    by_game = {}
+    for r in records:
+        by_game.setdefault(r["game_id"], []).append(r)
+    for game_id, rows in by_game.items():
+        game = games.get(game_id)
+        title = "%s, %s" % (rows[0]["game"], rows[0]["date"])
+        if game and game["away"].get("score") is not None:
+            title = "%s %s @ %s %s, %s" % (game["away"]["abbr"], game["away"]["score"],
+                                           game["home"]["abbr"], game["home"]["score"], rows[0]["date"])
+        lines += ["", "## " + title]
+        for r in rows:
+            if r["status"] != "confirmed" or not r["headline"]:
+                continue
+            line = "- %s **%s (%s): %+d %s** (now %d, was %d), seen %s after the game." % (
+                "🔴" if r["delta"] < 0 else "🟢", r["player_name"], r["team"], r["delta"], r["stat"],
+                r["new"], r["old"], waited(r["minutes_after_final"]))
+            if r.get("play"):
+                line += " Play: %s." % r["play"]
+            if game:
+                change = dict(r, stat=stat_keys[r["stat"]])
+                line += " [Post to X](%s)" % post_link(format_tweet(change, game))
+            lines.append(line)
+        small = ["%s %s %d -> %d" % (r["player_name"], r["stat"], r["old"], r["new"])
+                 for r in rows if r["status"] == "confirmed" and not r["headline"]]
+        if small:
+            lines.append("- Minor, no post: " + "; ".join(small))
+        back = ["%s %s %d -> %d" % (r["player_name"], r["stat"], r["old"], r["new"])
+                for r in rows if r["status"] != "confirmed"]
+        if back:
+            lines.append("- Flipped back, not a correction: " + "; ".join(back))
+
+    lines += ["", "Watching %d games." % len(games)]
+    reads = tracker.load_state().get("x_reads")
+    if reads:
+        lines.append("X search: %d posts read this month, about $%.2f." % (
+            reads["month_count"], reads["month_count"] * X_READ_PRICE))
+    return "\n".join(lines) + "\n"
+
+
 def send_test_notification(notifier):
     game = {
         "game_id": "test", "start_utc": "2026-11-15T02:00:00+00:00",
@@ -1103,7 +1174,8 @@ def send_test_notification(notifier):
 
 def main():
     parser = argparse.ArgumentParser(description="Track NBA postgame stat corrections.")
-    parser.add_argument("command", choices=["once", "report", "test-notify", "test-search"])
+    parser.add_argument("command", choices=["once", "report", "daily", "test-notify", "test-search"])
+    parser.add_argument("--hours", type=int, default=24, help="how far back 'daily' looks")
     parser.add_argument("--local", action="store_true",
                         help="allow 'once' outside GitHub Actions (changes the data files on this computer)")
     args = parser.parse_args()
@@ -1114,6 +1186,8 @@ def main():
 
     if args.command == "report":
         Tracker(base_dir).report()
+    elif args.command == "daily":
+        print(daily_report(Tracker(base_dir), args.hours), end="")
     elif args.command == "test-notify":
         if notifier is None:
             sys.exit("test-notify only works on GitHub. Use the 'Run now' button with the test option.")
