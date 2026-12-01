@@ -3,7 +3,7 @@
  "notify_count": 5,
  "notify_date": "2026-11-30",
  "outbox": [],
- "slow_check": "2026-11-30T23",
+ "slow_check": "2026-12-01T11",
  "sweep_date": "2026-11-30",
  "x_reads": {
   "day": "2026-11-30",
