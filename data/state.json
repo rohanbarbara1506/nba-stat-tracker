@@ -1,15 +1,15 @@
 {
  "limit_alert": "x-limit-2026-11-29",
- "notify_count": 5,
- "notify_date": "2026-11-30",
+ "notify_count": 1,
+ "notify_date": "2026-12-01",
  "outbox": [],
- "slow_check": "2026-12-01T11",
- "sweep_date": "2026-11-30",
+ "slow_check": "2026-12-01T15",
+ "sweep_date": "2026-12-01",
  "x_reads": {
-  "day": "2026-11-30",
-  "day_count": 40,
-  "month": "2026-11",
-  "month_count": 407,
-  "total": 407
+  "day": "2026-12-01",
+  "day_count": 10,
+  "month": "2026-12",
+  "month_count": 10,
+  "total": 417
  }
 }
