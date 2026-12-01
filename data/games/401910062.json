@@ -4,7 +4,7 @@
  "final_seen_utc": "2026-12-01T02:30:01+00:00",
  "away": {"abbr": "DEN", "name": "Nuggets", "score": 99},
  "home": {"abbr": "DET", "name": "Pistons", "score": 112},
- "pending": [{"delta": 1, "detected_utc": "2026-12-01T02:44:30+00:00", "minutes_after_final": 14, "new": 1, "note": "", "old": 0, "play": "Q4 2:22, Cam Whitmore makes 25-foot three point jumper (Zeke Nnaji assists)", "player_id": "4431690", "player_name": "Zeke Nnaji", "stat": "assists", "team": "DEN"}],
+ "pending": [],
  "players": {
   "4065813": {"name": "Alpha Diallo", "stats": {"assists": 0, "blocks": 0, "defensiveRebounds": 0, "fieldGoalsAttempted": 4, "fieldGoalsMade": 1, "fouls": 1, "freeThrowsAttempted": 0, "freeThrowsMade": 0, "offensiveRebounds": 0, "points": 2, "rebounds": 0, "steals": 1, "threePointFieldGoalsAttempted": 2, "threePointFieldGoalsMade": 0, "turnovers": 0}, "team": "DEN"},
   "4565698": {"name": "Bryce Hopkins", "stats": {"assists": 0, "blocks": 0, "defensiveRebounds": 3, "fieldGoalsAttempted": 5, "fieldGoalsMade": 1, "fouls": 2, "freeThrowsAttempted": 0, "freeThrowsMade": 0, "offensiveRebounds": 0, "points": 2, "rebounds": 3, "steals": 0, "threePointFieldGoalsAttempted": 1, "threePointFieldGoalsMade": 0, "turnovers": 1}, "team": "DEN"},
