@@ -199,7 +199,7 @@
 {"credits": [["4395630", "freeThrowsMade", 1], ["4395630", "points", 1]], "text": "Devin Vassell makes free throw 1 of 2", "when": "Q4 8:10"},
 {"credits": [["4395630", "freeThrowsMade", 1], ["4395630", "points", 1]], "text": "Devin Vassell makes free throw 2 of 2", "when": "Q4 8:10"},
 {"credits": [["5105623", "offensiveRebounds", 1], ["5105623", "rebounds", 1]], "text": "Kel'el Ware offensive rebound", "when": "Q4 7:49"},
-{"credits": [["4591725", "offensiveRebounds", 1], ["4591725", "rebounds", 1]], "text": "Ryan Rollins offensive rebound", "when": "Q4 7:47"},
+{"credits": [["5105623", "offensiveRebounds", 1], ["5105623", "rebounds", 1]], "text": "Kel'el Ware offensive rebound", "when": "Q4 7:47"},
 {"credits": [["4845367", "defensiveRebounds", 1], ["4845367", "rebounds", 1]], "text": "Stephon Castle defensive rebound", "when": "Q4 7:41"},
 {"credits": [["4397475", "defensiveRebounds", 1], ["4397475", "rebounds", 1]], "text": "AJ Green defensive rebound", "when": "Q4 7:33"},
 {"credits": [["4591725", "fieldGoalsMade", 1], ["4591725", "points", 3], ["4591725", "threePointFieldGoalsMade", 1], ["5105623", "assists", 1]], "text": "Ryan Rollins makes 24-foot three point jumper (Kel'el Ware assists)", "when": "Q4 7:18"},
