@@ -4,7 +4,7 @@
  "final_seen_utc": "2026-12-01T03:42:27+00:00",
  "away": {"abbr": "BOS", "name": "Celtics", "score": 125},
  "home": {"abbr": "DAL", "name": "Mavericks", "score": 101},
- "pending": [{"delta": 1, "detected_utc": "2026-12-01T03:56:55+00:00", "minutes_after_final": 14, "new": 5, "note": "", "old": 4, "player_id": "4397424", "player_name": "Neemias Queta", "stat": "rebounds", "team": "BOS"}, {"delta": 1, "detected_utc": "2026-12-01T03:56:55+00:00", "minutes_after_final": 14, "new": 2, "note": "", "old": 1, "player_id": "4397424", "player_name": "Neemias Queta", "stat": "offensiveRebounds", "team": "BOS"}, {"delta": 1, "detected_utc": "2026-12-01T03:56:55+00:00", "minutes_after_final": 14, "new": 4, "note": "", "old": 3, "player_id": "4896372", "player_name": "Walter Clayton Jr.", "stat": "assists", "team": "DAL"}, {"delta": -1, "detected_utc": "2026-12-01T03:56:55+00:00", "minutes_after_final": 14, "new": 2, "note": "", "old": 3, "play_options": ["Q1 1:44, Walter Clayton Jr. traveling turnover", "Q4 10:37, Walter Clayton Jr. out of bounds bad pass turnover", "Q4 0:58.7, Walter Clayton Jr. out of bounds bad pass turnover"], "player_id": "4896372", "player_name": "Walter Clayton Jr.", "stat": "turnovers", "team": "DAL"}],
+ "pending": [],
  "players": {
   "4593841": {"name": "Baylor Scheierman", "stats": {"assists": 3, "blocks": 0, "defensiveRebounds": 5, "fieldGoalsAttempted": 10, "fieldGoalsMade": 6, "fouls": 1, "freeThrowsAttempted": 4, "freeThrowsMade": 4, "offensiveRebounds": 1, "points": 19, "rebounds": 6, "steals": 2, "threePointFieldGoalsAttempted": 6, "threePointFieldGoalsMade": 3, "turnovers": 2}, "team": "BOS"},
   "5142621": {"name": "Chris Cenac Jr.", "stats": {}, "team": "BOS"},
