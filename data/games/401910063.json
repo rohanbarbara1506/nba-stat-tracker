@@ -4,7 +4,7 @@
  "final_seen_utc": "2026-12-01T02:58:58+00:00",
  "away": {"abbr": "OKC", "name": "Thunder", "score": 109},
  "home": {"abbr": "BKN", "name": "Nets", "score": 101},
- "pending": [{"delta": -1, "detected_utc": "2026-12-01T15:59:49+00:00", "minutes_after_final": 780, "new": 5, "note": "moved to Grant Nelson", "old": 6, "play_options": ["Q1 7:37, Julius Randle defensive rebound", "Q1 7:17, Julius Randle defensive rebound", "Q2 2:36, Julius Randle defensive rebound", "Q3 6:55, Julius Randle defensive rebound", "Q4 7:23, Julius Randle defensive rebound"], "player_id": "3064514", "player_name": "Julius Randle", "stat": "rebounds", "team": "BKN"}, {"delta": -1, "detected_utc": "2026-12-01T15:59:49+00:00", "minutes_after_final": 780, "new": 4, "note": "moved to Grant Nelson", "old": 5, "player_id": "3064514", "player_name": "Julius Randle", "stat": "defensiveRebounds", "team": "BKN"}, {"delta": 1, "detected_utc": "2026-12-01T15:59:49+00:00", "minutes_after_final": 780, "new": 5, "note": "moved from Julius Randle", "old": 4, "play_options": ["Q1 7:37, Julius Randle defensive rebound", "Q1 7:17, Julius Randle defensive rebound", "Q2 2:36, Julius Randle defensive rebound", "Q3 6:55, Julius Randle defensive rebound", "Q4 7:23, Julius Randle defensive rebound"], "player_id": "4702670", "player_name": "Grant Nelson", "stat": "rebounds", "team": "BKN"}, {"delta": 1, "detected_utc": "2026-12-01T15:59:49+00:00", "minutes_after_final": 780, "new": 3, "note": "moved from Julius Randle", "old": 2, "player_id": "4702670", "player_name": "Grant Nelson", "stat": "defensiveRebounds", "team": "BKN"}],
+ "pending": [],
  "players": {
   "5242502": {"name": "Ben Saraf", "stats": {}, "team": "BKN"},
   "5174655": {"name": "Chaney Johnson", "stats": {}, "team": "BKN"},
