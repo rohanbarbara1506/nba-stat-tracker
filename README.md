@@ -46,6 +46,9 @@ Then:
 
 ## Finding posts to reply to
 
+**Switched off on 2 December 2026.** The workflow no longer passes the X token to the bot, so
+nothing below runs and nothing is spent. The rest of this section describes how it worked.
+
 This part is optional and only runs when the repository has a secret named `X_BEARER_TOKEN`
 (an X API token). X charges about half a cent for each post a search returns.
 

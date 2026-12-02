@@ -32,8 +32,9 @@ jobs:
       cancel-in-progress: false
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      # Optional. When this secret exists, the bot searches X for posts to reply to.
-      X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+      # X search is switched off: the X token is no longer handed to the bot, so it cannot
+      # read posts on X. To switch it back on, add this line here:
+      #   X_BEARER_TOKEN: (the X_BEARER_TOKEN secret)
       # Optional. The account's X handle, so searches skip its own posts. GitHub hides it in logs.
       X_HANDLE: ${{ secrets.X_HANDLE }}
     steps:
